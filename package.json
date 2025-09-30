@@ -1,0 +1,16 @@
+{
+	"name": "play-orpc",
+	"type": "module",
+	"scripts": {
+		"start": "node --experimental-strip-types main.ts",
+		"test": "node --experimental-strip-types --test --test-reporter tap --experimental-test-coverage main.test.ts"
+	},
+	"dependencies": {
+		"@orpc/client": "^1.9.2",
+		"@orpc/contract": "^1.9.2",
+		"@orpc/openapi-client": "^1.9.2"
+	},
+	"devDependencies": {
+		"@types/node": "^24.6.0"
+	}
+}
